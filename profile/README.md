@@ -6,7 +6,7 @@
 
 <p><b>Discord bots in Kotlin, made simple</b></p>
 
-<p><a href="README.md">English</a> | <a href="README.ko.md">한국어/a></p>
+<p><a href="README.md">English</a> | <a href="README.ko.md">한국어</a></p>
 
 </div>
 
