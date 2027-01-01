@@ -4,22 +4,22 @@
 
 <h1>KiwiWhale</h1>
 
-<p><b>Kotlin으로 디스코드 봇을 쉽게 만듭니다</b></p>
+<p><b>Discord bots in Kotlin, made simple</b></p>
 
-<p><b>한국어</b> | <a href="README_EN.md">English</a></p>
+<p><a href="README.md">English</a> | <a href="README.ko.md">한국어/a></p>
 
 </div>
 
-KiwiWhale은 코루틴 기반 디스코드 봇 프레임워크 **kiwi**와, kiwi로 만든 봇을 개발합니다.
+KiwiWhale builds **kiwi**, a coroutine-native Discord bot framework, and bots made with it.
 
-## 프로젝트
+## Projects
 
-| 저장소 | 설명 |
+| Repository | Description |
 |---|---|
-| [**kiwi**](https://github.com/KiwiWhale/kiwi) | 함수에 어노테이션을 붙이면 명령어, 버튼, 작업이 됩니다. 디스코드 없이 테스트할 수 있습니다. |
-| [**kiwi-music**](https://github.com/KiwiWhale/kiwi-music) | kiwi와 Lavalink로 만든 음악 봇. 재생 중인 노래의 가사를 따라 보여줍니다. |
+| [**kiwi**](https://github.com/KiwiWhale/kiwi) | Annotate a function and it becomes a command, a button or a task. Testable without Discord. |
+| [**kiwi-music**](https://github.com/KiwiWhale/kiwi-music) | A music bot built on kiwi and Lavalink. Lyrics follow the song as it plays. |
 
-## 맛보기
+## A quick look
 
 ```kotlin
 @Component
@@ -29,11 +29,11 @@ class Commands {
 }
 ```
 
-따로 등록할 것 없이 `/ping` 명령어가 만들어집니다.
+That is a working `/ping` command, with nothing to register.
 
-## 링크
+## Links
 
-- [문서](https://kiwiwhale.github.io/kiwi/)
+- [Documentation](https://kiwiwhale.github.io/kiwi/)
 - [Maven Central](https://central.sonatype.com/artifact/io.github.kiwiwhale.kiwi/kiwi-core)
-- [IntelliJ 플러그인](https://plugins.jetbrains.com/plugin/37965-kiwi-bot-framework)
-- [버그 제보 및 제안](https://github.com/KiwiWhale/kiwi/issues)
+- [IntelliJ plugin](https://plugins.jetbrains.com/plugin/37965-kiwi-bot-framework)
+- [Bugs and suggestions](https://github.com/KiwiWhale/kiwi/issues)
