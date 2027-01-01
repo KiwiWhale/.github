@@ -6,7 +6,7 @@
 
 <p><b>Kotlin으로 디스코드 봇을 쉽게 만듭니다</b></p>
 
-<p><a href="README.md">English</a> | <a href="README.ko.md">한국어/a></p>
+<p><a href="README.md">English</a> | <a href="README.ko.md">한국어</a></p>
 
 </div>
 
